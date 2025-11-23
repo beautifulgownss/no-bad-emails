@@ -1,0 +1,65 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python build outputs
+build/
+dist/
+*.egg-info/
+
+# FastAPI auto-generated files (if any)
+instance/
+
+# Node frontend (Future-proof)
+# Uncomment these if you add a Next.js frontend later:
+# node_modules/
+# .next/
+# out/
+# npm-debug.log
+# yarn-debug.log
+# yarn-error.log
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+coverage.xml
+
+# Testing artifacts
+pytest_cache/
+.tox/
+
+# MyPy / static analysis
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Temporary files
+*.tmp
+*.temp

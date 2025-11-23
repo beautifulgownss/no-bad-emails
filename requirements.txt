@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+beautifulsoup4
+python-multipart
+pydantic
+pip freeze > requirements.txt
